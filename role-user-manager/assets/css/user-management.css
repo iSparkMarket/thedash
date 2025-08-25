@@ -1,0 +1,462 @@
+/* User Management Styles */
+
+/* Filters Section */
+.rum-filters-section {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.rum-filters-section h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.rum-filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.rum-filter-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 200px;
+}
+
+.rum-filter-group label {
+    font-weight: 500;
+    margin-bottom: 5px;
+    font-size: 13px;
+}
+
+.rum-filter-group select {
+    width: 100%;
+    max-width: 250px;
+}
+
+.rum-filter-actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+/* Users Table */
+.rum-users-section {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.rum-users-section h2 {
+    margin: 0;
+    padding: 15px 20px;
+    background: #f9f9f9;
+    border-bottom: 1px solid #ccd0d4;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.rum-users-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+}
+
+.rum-users-table th {
+    background: #f9f9f9;
+    border-bottom: 1px solid #ccd0d4;
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 13px;
+    color: #23282d;
+}
+
+.rum-users-table td {
+    border-bottom: 1px solid #f0f0f1;
+    padding: 12px 15px;
+    vertical-align: top;
+    font-size: 13px;
+}
+
+.rum-users-table tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+.rum-users-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* User Actions */
+.rum-user-actions {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.rum-user-actions .button {
+    font-size: 12px;
+    padding: 4px 8px;
+    height: auto;
+    line-height: 1.4;
+}
+
+/* Modal Styles */
+.rum-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.rum-modal-content {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    max-width: 600px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.rum-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    border-bottom: 1px solid #e5e5e5;
+    background: #f9f9f9;
+    border-radius: 8px 8px 0 0;
+}
+
+.rum-modal-header h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #23282d;
+}
+
+.rum-modal-close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: background-color 0.2s;
+}
+
+.rum-modal-close:hover {
+    background-color: #e5e5e5;
+    color: #333;
+}
+
+.rum-modal-body {
+    padding: 25px;
+}
+
+.rum-modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 20px 25px;
+    border-top: 1px solid #e5e5e5;
+    background: #f9f9f9;
+    border-radius: 0 0 8px 8px;
+}
+
+/* Form Groups */
+.rum-form-group {
+    margin-bottom: 20px;
+}
+
+.rum-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #23282d;
+    font-size: 14px;
+}
+
+.rum-form-group select {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    background: #fff;
+}
+
+.rum-form-group select:focus {
+    border-color: #0073aa;
+    box-shadow: 0 0 0 1px #0073aa;
+    outline: none;
+}
+
+.rum-form-group small {
+    display: block;
+    margin-top: 5px;
+    color: #666;
+    font-size: 12px;
+    font-style: italic;
+}
+
+/* Help Text Styling */
+#rum-parent-help-text,
+#rum-program-help-text,
+#rum-sites-help-text {
+    display: block;
+    margin-top: 5px;
+    color: #0073aa;
+    font-size: 12px;
+    font-style: italic;
+    background: #f0f6fc;
+    padding: 8px;
+    border-radius: 3px;
+    border-left: 3px solid #0073aa;
+}
+
+/* Role-based Field Styling */
+.rum-form-group[style*="display: none"] {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.rum-form-group:not([style*="display: none"]) {
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+/* Required Field Styling */
+.rum-form-group select[required] {
+    border-color: #0073aa;
+}
+
+.rum-form-group select[required]:focus {
+    border-color: #0073aa;
+    box-shadow: 0 0 0 1px #0073aa;
+}
+
+/* Disabled Field Styling */
+.rum-form-group select:disabled {
+    background-color: #f6f7f7;
+    color: #666;
+    cursor: not-allowed;
+}
+
+/* Multiple Select Styling */
+.rum-form-group select[multiple] {
+    min-height: 120px;
+    max-height: 200px;
+}
+
+.rum-form-group select[multiple] option {
+    padding: 4px 8px;
+}
+
+.rum-form-group select[multiple] option:checked {
+    background-color: #0073aa;
+    color: white;
+}
+
+/* Pagination */
+.rum-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding: 20px;
+    background: #f9f9f9;
+    border-top: 1px solid #ccd0d4;
+}
+
+.rum-pagination .page-numbers {
+    display: inline-block;
+    padding: 8px 12px;
+    text-decoration: none;
+    border: 1px solid #ddd;
+    background: #fff;
+    color: #0073aa;
+    border-radius: 3px;
+    font-size: 13px;
+    min-width: 35px;
+    text-align: center;
+}
+
+.rum-pagination .page-numbers:hover {
+    background: #f1f1f1;
+    border-color: #999;
+}
+
+.rum-pagination .page-numbers.current {
+    background: #0073aa;
+    border-color: #0073aa;
+    color: #fff;
+}
+
+/* Loading State */
+.rum-loading {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    font-style: italic;
+}
+
+/* Loading State for Dropdowns */
+.rum-form-group select.loading {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="%23666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 11-6.219-8.56"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 8px center;
+    background-size: 16px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .rum-filter-row {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .rum-filter-group {
+        min-width: auto;
+    }
+    
+    .rum-filter-group select {
+        max-width: none;
+    }
+    
+    .rum-filter-actions {
+        flex-wrap: wrap;
+    }
+    
+    .rum-users-table {
+        font-size: 12px;
+    }
+    
+    .rum-users-table th,
+    .rum-users-table td {
+        padding: 8px 10px;
+    }
+    
+    .rum-modal {
+        padding: 10px;
+    }
+    
+    .rum-modal-content {
+        max-width: none;
+        margin: 0;
+    }
+    
+    .rum-modal-header,
+    .rum-modal-body,
+    .rum-modal-footer {
+        padding: 15px;
+    }
+    
+    .rum-user-actions {
+        flex-direction: column;
+        gap: 3px;
+    }
+    
+    .rum-user-actions .button {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* Accessibility */
+.rum-modal:focus {
+    outline: none;
+}
+
+.rum-modal-content:focus {
+    outline: none;
+}
+
+/* Modal Animation Improvements */
+.rum-modal {
+    animation: fadeIn 0.3s ease-out;
+}
+
+.rum-modal-content {
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* WordPress Admin Integration */
+.wp-admin .rum-modal {
+    z-index: 100000;
+}
+
+.wp-admin .rum-modal-content {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+/* Button States */
+.rum-modal-footer .button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Form Validation */
+.rum-form-group select:invalid {
+    border-color: #dc3232;
+}
+
+.rum-form-group select:invalid:focus {
+    box-shadow: 0 0 0 1px #dc3232;
+}
+
+/* Descendants Tree */
+.rum-tree { list-style: none; margin: 0; padding-left: 0; }
+.rum-tree > li { margin: 6px 0; }
+.rum-tree-item { display: flex; flex-direction: column; gap: 4px; }
+.rum-tree-meta { display: flex; flex-wrap: wrap; gap: 8px; color: #555; font-size: 12px; }
+.rum-badge { background: #e9f5ff; color: #0073aa; border: 1px solid #cde8ff; border-radius: 3px; padding: 2px 6px; font-size: 11px; }
+
+/* Ensure view modal scrolls if content large */
+#rum-view-descendants-modal .rum-modal-content { max-height: 90vh; overflow-y: auto; }
